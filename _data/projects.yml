@@ -5,6 +5,9 @@
   text_en: "Ongoing multi-partner European project on sustainable biomass production, soil health restoration, land-use transitions and decision-support for policy and practice, launched on 1 September 2026."
   text_es: "Proyecto europeo multisocio en marcha desde el 1 de septiembre de 2026 sobre producción sostenible de biomasa, restauración del suelo, transiciones de uso de la tierra y apoyo a decisiones para política y práctica."
   links:
+    - label_en: "Project website"
+      label_es: "Sitio del proyecto"
+      url: "https://soilbiomassplus.eu/"
     - label_en: "Project details"
       label_es: "Ficha del proyecto"
       url: "https://cordis.europa.eu/project/id/101297008"  

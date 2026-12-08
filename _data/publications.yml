@@ -95,6 +95,9 @@ categories:
             url: "https://doi.org/10.1016/j.indic.2026.101559"
           - label: "Article"
             url: "https://www.sciencedirect.com/science/article/pii/S2665972726004484"
+          - label_en: "Media coverage: Scienmag · 10 October 2026"
+            label_es: "Cobertura en medios: Scienmag · 10 de octubre de 2026"
+            url: "https://scienmag.com/when-farming-gets-greener-new-index-reveals-hidden-sustainability-gains-in-uk-agriculture/"
 
       - type_en: "Journal article"
         type_es: "Art&iacute;culo en revista"

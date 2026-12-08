@@ -142,7 +142,7 @@ layout: null
             {% if item.links %}
               <p class="publication-links">
                 {% for link in item.links %}
-                  <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }}</a>
+                  <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label_en | default: link.label }}</a>
                 {% endfor %}
               </p>
             {% endif %}
