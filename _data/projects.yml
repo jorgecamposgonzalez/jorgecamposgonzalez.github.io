@@ -8,9 +8,12 @@
     - label_en: "Project website"
       label_es: "Sitio del proyecto"
       url: "https://soilbiomassplus.eu/"
-    - label_en: "Project details"
-      label_es: "Ficha del proyecto"
-      url: "https://cordis.europa.eu/project/id/101297008"  
+    - label_en: "CORDIS"
+      label_es: "CORDIS"
+      url: "https://cordis.europa.eu/project/id/101297008"
+    - label_en: "Watch my project introduction (8 min)"
+      label_es: "Ver mi presentación del proyecto (8 min, en inglés)"
+      url: "https://youtu.be/y02ot6d5ggg?t=114"
 
 - id: sustainable
   title: "sustAInable"
